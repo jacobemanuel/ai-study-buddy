@@ -2,9 +2,11 @@
 
 A platform for a user study that compares an AI text tutor with a speaking avatar tutor. I built it end to end as technical and product lead in a five-person student team.
 
+[See this project on majewski.studio](https://majewski.studio/#p7)
+
 [![platform tests](https://github.com/jacobemanuel/ai-study-buddy/actions/workflows/platform-tests.yml/badge.svg)](https://github.com/jacobemanuel/ai-study-buddy/actions/workflows/platform-tests.yml)
 
-`Human-AI Interaction` · `Experimental Software` · `TypeScript` · `React` · `Supabase` · `Embodied AI`
+`Human-AI interaction` · `Experimental software` · `TypeScript` · `React` · `Supabase` · `Embodied AI`
 
 | Context | My role | Study design | Public scope |
 |---|---|---|---|
@@ -84,14 +86,14 @@ The researcher dashboard supports:
 - completeness checks across demographics, pre-test, learning and post-test
 - timing-based flags for sessions that progress implausibly fast
 - reading through text and avatar transcripts
-- explicit accept or ignore decisions before a session goes into analysis
+- explicit accept or reject decisions before a session goes into analysis
 - condition-level pre/post summaries
 - question-level performance, timing and exploratory correlations
 - filtered exports for independent analysis
 
 ![Research dashboard with aggregate study and data-quality views](media/research-dashboard.png)
 
-*The snapshot uses the "Completed only" filter: 15 completed sessions, 7 with the text tutor and 8 with the avatar. Flagged sessions aren't in it. Eight were excluded after review and three were still waiting for it. The validated sample can differ from statistic to statistic after completion checks, exclusions and missing-data rules.*
+*The snapshot uses the "Completed Only" filter and shows 15 completed sessions, 7 with the text tutor and 8 with the avatar. Flagged sessions are in it only after a researcher has accepted them. Eight were excluded after review and three were still waiting for it. The validated sample can differ from statistic to statistic after completion checks, exclusions and missing-data rules.*
 
 Telling **recorded sessions** apart from the **validated sample used for a specific statistic** was a core requirement, so a dashboard number can't be mistaken for a validated result.
 
