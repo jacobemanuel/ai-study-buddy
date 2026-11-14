@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AI Study Buddy: a study platform comparing a text AI tutor with a speaking avatar tutor"
+abstract: >-
+  An end-to-end platform for a user study that compares an AI text tutor with an
+  embodied avatar tutor that speaks. It takes a participant from consent and a
+  baseline test through one of the two tutor conditions to the post-test, records
+  interaction and timing data, checks session quality and exports the data for
+  analysis. It was built as the technical system of a five-person student team's
+  course project in Human-AI Interaction at the Technical University of Munich;
+  the study itself was a team effort.
+type: software
+authors:
+  - family-names: Majewski
+    given-names: Jakub
+    website: "https://majewski.studio"
+repository-code: "https://github.com/jacobemanuel/ai-study-buddy"
+keywords:
+  - human-AI interaction
+  - embodied AI
+  - AI tutoring
+  - user study
+  - research software
+  - React
+  - Supabase
+  - TypeScript
