@@ -22,7 +22,7 @@ Both tutors had to teach the same material, work in real participant sessions an
 
 I built an end-to-end study platform for it. It takes a participant from consent and a baseline test through one of the two tutor conditions to the post-test. It records interaction and timing data, checks session quality and produces exports for analysis.
 
-The study looked at **trust, engagement and learning** in an AI-literacy task. Correct answers to the CFG-scale question went up from **23% before the learning session to 95% afterward** across the complete cohort. That's a descriptive pre/post result for the whole study. It doesn't show that the avatar alone caused the change.
+The study looked at **trust, engagement and learning** in an AI-literacy task. Across the 30-participant comparison, mean knowledge assessment scores increased from approximately **74% before the learning session to 95% afterward (+21 percentage points)**, based on the rounded group means reported in Figure 2 of the course report. The text-tutor group improved from 76% to 93%, and the embodied-avatar group from 72% to 97%. The difference in knowledge gains between conditions was not statistically significant. These are descriptive pre/post results, not evidence that the avatar alone caused the improvement.
 
 ## Two tutor experiences, one learning task
 
@@ -101,7 +101,7 @@ Telling **recorded sessions** apart from the **validated sample used for a speci
 
 The apparatus supports condition-specific entry links. There's also a manual condition-selection route. A rigorous deployment has to document which route was used and how assignment was controlled.
 
-Time correlations in a small validated subset are exploratory. They can generate hypotheses. They don't show that session duration or avatar exposure caused a learning outcome. The same goes for the 23% to 95% knowledge result, which shows learning across the complete experience. It doesn't show which interface component produced it.
+Time correlations in a small validated subset are exploratory. They can generate hypotheses. They don't show that session duration or avatar exposure caused a learning outcome. The same applies to the reported pre/post knowledge gains: they describe improvement across the learning experience, but do not establish which interface component caused it or demonstrate equivalence between the two conditions.
 
 I kept these limitations explicit because the dashboard is only useful when its numbers stay interpretable.
 
