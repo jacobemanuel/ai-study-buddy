@@ -1,6 +1,6 @@
 # AI Study Buddy
 
-A platform for a user study that compares an AI text tutor with a speaking avatar tutor. I built it end to end as technical and product lead in a five-person student team.
+I built the platform for a study at TUM comparing a text tutor with a speaking avatar. As technical and product lead in a team of five, I took it from the first consent screen to the dashboard we used to review sessions and export the results.
 
 [See this project on majewski.studio](https://majewski.studio/#p7)
 
@@ -16,13 +16,13 @@ A platform for a user study that compares an AI text tutor with a speaking avata
 
 ## Research question
 
-How does the experience of learning with an AI tutor change when a familiar chat interface is replaced by an embodied avatar that speaks?
+Would people trust an AI tutor more, stay more engaged or learn more if they could see and hear it?
 
-Both tutors had to teach the same material, work in real participant sessions and record enough data for a fair comparison.
+We taught the same material in both groups. My platform linked each conversation to the participant’s answers before and after the lesson, so the team could follow an individual session from start to finish.
 
-I built an end-to-end study platform for it. It takes a participant from consent and a baseline test through one of the two tutor conditions to the post-test. It records interaction and timing data, checks session quality and produces exports for analysis.
+**[Explore the platform](platform/) · [See the study flow](#study-flow) · [How we reviewed sessions](#keeping-the-study-measurable)**
 
-The study looked at **trust, engagement and learning** in an AI-literacy task. Across the 30-participant comparison, mean knowledge assessment scores increased from approximately **74% before the learning session to 95% afterward (+21 percentage points)**, based on the rounded group means reported in Figure 2 of the course report. The text-tutor group improved from 76% to 93%, and the embodied-avatar group from 72% to 97%. The difference in knowledge gains between conditions was not statistically significant. These are descriptive pre/post results, not evidence that the avatar alone caused the improvement.
+**What we found.** In our 30-participant study, the text group went from 76% to 93% on the knowledge test and the avatar group from 72% to 97%. These are the rounded group means from Figure 2 of our course report. The difference in learning gains between tutors was statistically inconclusive.
 
 ## Two tutor experiences, one learning task
 
@@ -95,7 +95,7 @@ The researcher dashboard supports:
 
 *The snapshot uses the "Completed Only" filter and shows 15 completed sessions, 7 with the text tutor and 8 with the avatar. Flagged sessions are in it only after a researcher has accepted them. Eight were excluded after review and three were still waiting for it. The validated sample can differ from statistic to statistic after completion checks, exclusions and missing-data rules.*
 
-Telling **recorded sessions** apart from the **validated sample used for a specific statistic** was a core requirement, so a dashboard number can't be mistaken for a validated result.
+The dashboard shows one point in the review process. The results above come from the course report.
 
 ## Limitations
 
@@ -103,7 +103,7 @@ The apparatus supports condition-specific entry links. There's also a manual con
 
 Time correlations in a small validated subset are exploratory. They can generate hypotheses. They don't show that session duration or avatar exposure caused a learning outcome. The same applies to the reported pre/post knowledge gains: they describe improvement across the learning experience, but do not establish which interface component caused it or demonstrate equivalence between the two conditions.
 
-I kept these limitations explicit because the dashboard is only useful when its numbers stay interpretable.
+The final review step lets researchers inspect a flagged session before deciding whether to include it.
 
 ## Privacy
 
@@ -116,13 +116,13 @@ I kept these limitations explicit because the dashboard is only useful when its 
 
 ## My contribution
 
-I was the technical and product lead in a five-person student team. I turned the study concept into the system architecture and built the platform end to end. My work covered the participant experience, tutor integration, database model, server functions, telemetry, research dashboard, validation workflow, exports and deployment. It also included operational debugging during the study.
+I designed the system and implemented the study flow, tutor integrations, database, server functions, session checks, researcher dashboard and exports. I also deployed the platform and debugged it during the study.
 
-The rest of the team worked on research framing, study materials, analysis, reporting and media. The study was a team effort and my part was the technical system and running it.
+My teammates worked on the research questions, study materials, analysis, report and media.
 
-## Relevance to immersive research
+## A design choice I would reuse
 
-AI Study Buddy isn't a VR application. The part that carries over to immersive research is the infrastructure: controlled participant flows, multimodal integration, instrumentation, failure handling, data provenance and documented threats to validity. A VR study needs the same.
+I kept the lesson separate from the tutor interface. That let us reuse the same material, timing checks and test questions when we switched from written chat to a speaking avatar.
 
 ## Public scope
 
